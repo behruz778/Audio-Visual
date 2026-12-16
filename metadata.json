@@ -1,0 +1,6 @@
+{
+  "name": "Audio Visual",
+  "description": "Universal onlayn va oflayn musiqa pleyeri, sinxron matnlar, o'zbekcha tarjima va chuqur AI ma'no tahlili.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
